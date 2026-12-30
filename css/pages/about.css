@@ -1,0 +1,249 @@
+/* ==========================================================================
+   KORA — page À propos
+   ========================================================================== */
+
+.about-intro {
+  padding-block: var(--section-y);
+}
+
+.about-intro__grid {
+  display: grid;
+  gap: clamp(2rem, 5vw, 4.5rem);
+}
+
+.about-intro__media {
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: var(--c-limestone-deep);
+  align-self: start;
+}
+
+.about-intro__media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.about-intro__media figcaption {
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+  padding: 0.75rem 0.9rem;
+  color: var(--c-text-soft);
+  font-family: var(--font-mono);
+  font-size: 0.61rem;
+  letter-spacing: 0.06em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.about-intro__media figcaption span {
+  color: var(--c-copper-dark);
+}
+
+.about-intro__body {
+  display: grid;
+  gap: 1.15rem;
+  align-content: center;
+}
+
+.about-intro h2 {
+  font-size: clamp(2.25rem, 4.6vw, 3.7rem);
+  font-weight: 380;
+  letter-spacing: -0.027em;
+  line-height: 1.02;
+}
+
+.about-intro__body > p {
+  max-width: 60ch;
+  color: var(--c-text-soft);
+  line-height: 1.78;
+}
+
+.identity-card {
+  display: grid;
+  max-width: 36rem;
+  margin: 0.4rem 0 0;
+  border-top: 1px solid var(--c-stone);
+}
+
+.identity-card div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--c-stone);
+}
+
+.identity-card dt {
+  color: var(--c-sage-deep);
+  font-family: var(--font-mono);
+  font-size: 0.63rem;
+  letter-spacing: 0.1em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.identity-card dd {
+  color: var(--c-graphite);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  text-align: right;
+}
+
+/* Dossier technique ------------------------------------------------------- */
+.about-dossier {
+  overflow: clip;
+}
+
+.dossier-grid {
+  display: grid;
+  gap: clamp(2.25rem, 5vw, 4.5rem);
+}
+
+.dossier {
+  margin: 0;
+  border-top: 1px solid var(--c-graphite-line);
+}
+
+.dossier__row {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1.35rem 0;
+  border-bottom: 1px solid var(--c-graphite-line);
+}
+
+.dossier__row dt {
+  color: var(--c-brass);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.dossier__row dd {
+  color: #d0d5ce;
+  font-size: 0.94rem;
+  line-height: 1.75;
+}
+
+.skills h3 {
+  margin-bottom: 1rem;
+  color: var(--c-limestone);
+  font-size: clamp(1.5rem, 2.5vw, 1.9rem);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+.skills .list-markers {
+  gap: 0.7rem 1.75rem;
+  color: #d0d5ce;
+  font-size: 0.92rem;
+}
+
+.skills__note {
+  margin-top: 1.5rem;
+}
+
+/* Méthode et engagements -------------------------------------------------- */
+.commitments-grid {
+  display: grid;
+  gap: clamp(2.25rem, 5vw, 4.5rem);
+}
+
+.commitments-intro {
+  display: grid;
+  gap: 1.1rem;
+  align-content: start;
+}
+
+.commitments-intro h2 {
+  font-size: clamp(2.35rem, 5vw, 4rem);
+  font-weight: 380;
+  letter-spacing: -0.026em;
+  line-height: 1.02;
+}
+
+.commitments-intro > p:not(.mono-label) {
+  max-width: 42ch;
+  color: var(--c-text-soft);
+  line-height: 1.75;
+}
+
+.commitments {
+  border-top: 1px solid var(--c-stone);
+}
+
+.commitment {
+  display: grid;
+  grid-template-columns: 2.6rem minmax(0, 1fr);
+  gap: 0.15rem 0.9rem;
+  padding: 1.6rem 0;
+  border-bottom: 1px solid var(--c-stone);
+}
+
+.commitment__num {
+  grid-row: 1 / 3;
+  color: var(--c-copper-dark);
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 380;
+  line-height: 1.15;
+}
+
+.commitment h3 {
+  margin-bottom: 0.4rem;
+  font-size: clamp(1.4rem, 2.4vw, 1.85rem);
+  font-weight: 420;
+  line-height: 1.15;
+}
+
+.commitment p {
+  max-width: 62ch;
+  color: var(--c-text-soft);
+  font-size: 0.94rem;
+  line-height: 1.72;
+}
+
+.commitments-foot {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+}
+
+.commitments-foot .note {
+  max-width: 72ch;
+}
+
+@media (min-width: 600px) {
+  .skills .list-markers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .about-intro__grid {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    align-items: center;
+  }
+
+  .dossier-grid {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    align-items: start;
+  }
+
+  .commitments-grid {
+    grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+    align-items: start;
+  }
+
+  .commitments-intro {
+    position: sticky;
+    top: calc(var(--header-height) + 2rem);
+  }
+}

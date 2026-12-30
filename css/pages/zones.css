@@ -1,0 +1,142 @@
+/* ==========================================================================
+   KORA — page Zones d'intervention
+   ========================================================================== */
+
+.zones-page {
+  padding-block: clamp(1.75rem, 4vw, 3rem) var(--section-y);
+}
+
+.zones-layout {
+  display: grid;
+  gap: clamp(2.25rem, 5vw, 4rem);
+}
+
+.zones-main {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.zones-main h2 {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 390;
+  letter-spacing: -0.025em;
+  line-height: 1.04;
+}
+
+.zones-main > p {
+  max-width: 62ch;
+  color: var(--c-text-soft);
+  line-height: 1.78;
+}
+
+.zones-main .zone-table {
+  margin-top: 1rem;
+}
+
+.zone-table--large .zone-row {
+  padding: 1.1rem 0;
+}
+
+.zone-table--large .zone-row__name {
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+}
+
+.zones-aside {
+  display: grid;
+  gap: 1.25rem;
+  align-content: start;
+}
+
+.info-panel {
+  padding: 1.3rem 1.3rem 1.4rem;
+  border: 1px solid var(--c-stone);
+  border-radius: var(--radius-md);
+  background: var(--c-limestone-soft);
+}
+
+.info-panel h3 {
+  margin-bottom: 0.55rem;
+  color: var(--c-graphite);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+}
+
+.info-panel p,
+.info-panel li {
+  color: var(--c-text-soft);
+  font-size: 0.9rem;
+  line-height: 1.72;
+}
+
+.info-panel p + p,
+.info-panel p + ul,
+.info-panel ul + p {
+  margin-top: 0.7rem;
+}
+
+.info-panel .list-markers {
+  gap: 0.45rem;
+}
+
+.info-panel .list-markers li {
+  padding-left: 1.05rem;
+  font-size: 0.9rem;
+}
+
+.zones-aside .btn {
+  justify-self: start;
+}
+
+.zone-check {
+  padding-block: var(--section-y);
+  border-top: 1px solid var(--c-stone);
+  background: var(--c-limestone-deep);
+}
+
+.zone-check__grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.zone-check h2 {
+  font-size: clamp(2.1rem, 4.4vw, 3.5rem);
+  font-weight: 380;
+  letter-spacing: -0.025em;
+  line-height: 1.02;
+}
+
+.zone-check p:not(.mono-label) {
+  max-width: 60ch;
+  color: var(--c-text-soft);
+  line-height: 1.78;
+}
+
+.zone-check__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.25rem;
+}
+
+@media (min-width: 900px) {
+  .zones-layout {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: clamp(2.5rem, 6vw, 5.5rem);
+    align-items: start;
+  }
+
+  .zone-check__grid {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 2rem 4rem;
+  }
+
+  .zone-check__grid > :first-child {
+    display: grid;
+    gap: 1rem;
+  }
+}

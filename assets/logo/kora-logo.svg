@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 48" width="184" height="48" role="img" aria-labelledby="t">
+  <title id="t">KORA — Électricité</title>
+  <rect x="2" y="4" width="40" height="40" rx="3" fill="#202A27"/>
+  <path d="M14 12v24M14 24.2 28.8 12M14 23.8 30.2 36" fill="none" stroke="#F3F0E8" stroke-width="2.2" stroke-linecap="square"/>
+  <circle cx="29.3" cy="24.1" r="3.2" fill="#D5AC50"/>
+  <text x="56" y="30" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="600" letter-spacing="1.5" fill="#202A27">KORA</text>
+  <text x="57" y="42" font-family="'Courier New', monospace" font-size="6.6" letter-spacing="2.2" fill="#4F5D53">ÉLECTRICITÉ</text>
+</svg>

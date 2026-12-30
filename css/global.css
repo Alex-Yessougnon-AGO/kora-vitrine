@@ -1,0 +1,352 @@
+/* ==========================================================================
+   KORA — styles globaux : base, typographie, utilitaires
+   ========================================================================== */
+
+html {
+  background: var(--c-limestone);
+  scrollbar-color: var(--c-sage) var(--c-limestone-deep);
+  scrollbar-width: thin;
+}
+
+body {
+  background: var(--c-limestone);
+  color: var(--c-text);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.65;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--c-brass);
+  color: var(--c-graphite);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--c-limestone-deep);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--c-sage);
+  border: 2px solid var(--c-limestone-deep);
+  border-radius: 10px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--c-graphite);
+  font-family: var(--font-display);
+  font-weight: 420;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+h1 em,
+h2 em,
+h3 em {
+  color: var(--c-copper);
+  font-weight: 320;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+strong {
+  font-weight: 600;
+}
+
+small {
+  font-size: 0.8125rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--c-copper-dark);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.section--dark :focus-visible,
+.site-footer :focus-visible,
+.cta-band :focus-visible,
+.mobile-cta :focus-visible {
+  outline-color: var(--c-brass);
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 200;
+  transform: translateY(-200%);
+  background: var(--c-graphite);
+  color: var(--c-limestone);
+  padding: 0.8rem 1.1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+  outline-color: var(--c-brass);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.container--wide {
+  max-width: 1440px;
+}
+
+.section {
+  position: relative;
+  padding-block: var(--section-y);
+}
+
+.section--tight {
+  padding-block: clamp(3rem, 6vw, 5rem);
+}
+
+.section--dark {
+  background: var(--c-graphite);
+  color: var(--c-limestone);
+}
+
+.section--dark h2,
+.section--dark h3 {
+  color: var(--c-limestone);
+}
+
+.section--dark h2 em,
+.section--dark h3 em {
+  color: var(--c-copper-light);
+}
+
+.section--deep {
+  background: var(--c-limestone-deep);
+}
+
+.section--flush-top {
+  padding-top: 0;
+}
+
+.rule {
+  border: 0;
+  border-top: 1px solid var(--c-stone);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  letter-spacing: 0.11em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.mono-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--c-sage-deep);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.mono-label::before {
+  content: "";
+  width: 1.6rem;
+  height: 1px;
+  background: var(--c-copper);
+  flex: none;
+}
+
+.mono-label--light {
+  color: var(--c-brass);
+}
+
+.mono-label--light::before {
+  background: var(--c-copper-light);
+}
+
+.mono-label--plain::before {
+  display: none;
+}
+
+.lead {
+  font-size: clamp(1.05rem, 1.45vw, 1.2rem);
+  line-height: 1.7;
+  color: var(--c-text-soft);
+}
+
+.section--dark .lead {
+  color: #c8cdc5;
+}
+
+.placeholder {
+  display: inline;
+  background: var(--c-brass-wash);
+  color: var(--c-graphite);
+  padding: 0.05em 0.35em;
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.82em;
+  letter-spacing: 0;
+  text-transform: none;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.section--dark .placeholder {
+  background: rgba(213, 172, 80, 0.18);
+  color: var(--c-brass);
+}
+
+.note {
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-start;
+  color: var(--c-text-soft);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.note .icon {
+  flex: none;
+  margin-top: 0.15rem;
+  color: var(--c-copper-dark);
+}
+
+.note--boxed {
+  background: var(--c-limestone-soft);
+  border: 1px solid var(--c-stone);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1rem;
+}
+
+.note--dark {
+  color: #c8cdc5;
+}
+
+.note--dark .icon {
+  color: var(--c-brass);
+}
+
+.icon {
+  width: 1.25em;
+  height: 1.25em;
+  flex: none;
+  vertical-align: middle;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Listes à puces architecturées : un simple carré cuivre, pas de puce ronde. */
+.list-markers {
+  display: grid;
+  gap: 0.7rem;
+  padding: 0;
+  list-style: none;
+}
+
+.list-markers li {
+  position: relative;
+  padding-left: 1.15rem;
+  line-height: 1.6;
+}
+
+.list-markers li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 5px;
+  height: 5px;
+  background: var(--c-copper);
+}
+
+.section--dark .list-markers li::before {
+  background: var(--c-brass);
+}
+
+/* Apparition initiale du hero : un seul moment orchestré, jamais bloquant. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero__content > * {
+    animation: kora-rise 0.75s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .hero__content > :nth-child(1) { animation-delay: 0.05s; }
+  .hero__content > :nth-child(2) { animation-delay: 0.12s; }
+  .hero__content > :nth-child(3) { animation-delay: 0.2s; }
+  .hero__content > :nth-child(4) { animation-delay: 0.28s; }
+  .hero__content > :nth-child(5) { animation-delay: 0.36s; }
+
+  .hero__visual {
+    animation: kora-frame 0.9s 0.18s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .page-head__grid > * {
+    animation: kora-rise 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .page-head__grid > :nth-child(2) { animation-delay: 0.1s; }
+}
+
+@keyframes kora-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes kora-frame {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

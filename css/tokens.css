@@ -1,0 +1,126 @@
+/* ==========================================================================
+   KORA — Design tokens
+   Identité : Contemporary Electrical Craftsmanship
+   ========================================================================== */
+
+/* Polices hébergées localement — aucune requête vers Google au chargement. */
+@font-face {
+  font-family: "Newsreader";
+  src: url("../assets/fonts/newsreader-normal-300_700.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Newsreader";
+  src: url("../assets/fonts/newsreader-italic-300_700.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("../assets/fonts/ibm-plex-sans-normal-400.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("../assets/fonts/ibm-plex-sans-normal-500.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("../assets/fonts/ibm-plex-sans-normal-600.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../assets/fonts/ibm-plex-mono-normal-400.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../assets/fonts/ibm-plex-mono-normal-500.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+:root {
+  /* Palette officielle */
+  --c-graphite: #202a27;
+  --c-limestone: #f3f0e8;
+  --c-copper: #a65f43;
+  --c-brass: #d5ac50;
+  --c-sage: #66756a;
+  --c-stone: #ddd8cc;
+  --c-white: #ffffff;
+  --c-text: #252a27;
+
+  /* Déclinaisons strictement dérivées de la palette */
+  --c-graphite-soft: #2b3834;
+  --c-graphite-line: rgba(243, 240, 232, 0.16);
+  --c-limestone-deep: #e9e4d8;
+  --c-limestone-soft: #f8f6f0;
+  --c-text-soft: #4f5a54;
+  --c-sage-deep: #4f5d53;
+  --c-copper-dark: #8e4e35;
+  --c-copper-light: #e0a184;
+  --c-brass-light: #e2bc65;
+  --c-brass-wash: #f1e4c6;
+
+  /* Typographie */
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+  /* Mesures */
+  --container: 1240px;
+  --gutter: clamp(1.25rem, 5vw, 3.5rem);
+  --section-y: clamp(4.25rem, 9vw, 8rem);
+  --measure: 68ch;
+  --header-height: 4.5rem;
+
+  /* Rythme */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Formes */
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* Élévation : une seule valeur, rarement utilisée */
+  --shadow-soft: 0 1px 2px rgba(32, 42, 39, 0.05), 0 10px 30px rgba(32, 42, 39, 0.07);
+}
+
+@media (min-width: 1080px) {
+  :root {
+    --header-height: 5rem;
+  }
+}

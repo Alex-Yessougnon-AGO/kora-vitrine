@@ -1,0 +1,285 @@
+/* ==========================================================================
+   KORA — page Contact et demande de devis
+   ========================================================================== */
+
+.contact-page {
+  padding-block: clamp(1.75rem, 4vw, 3rem) var(--section-y);
+}
+
+.contact-layout {
+  display: grid;
+  gap: clamp(2.25rem, 5vw, 4rem);
+}
+
+.contact-info {
+  display: grid;
+  gap: 1.75rem;
+  align-content: start;
+}
+
+.contact-info__intro {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.contact-info__intro h2 {
+  font-size: clamp(2rem, 3.8vw, 2.9rem);
+  font-weight: 390;
+  letter-spacing: -0.024em;
+  line-height: 1.05;
+}
+
+.contact-info__intro p {
+  max-width: 44ch;
+  color: var(--c-text-soft);
+  line-height: 1.75;
+}
+
+.contact-cards {
+  display: grid;
+  border-top: 1px solid var(--c-stone);
+}
+
+.contact-card {
+  display: grid;
+  grid-template-columns: 1.9rem minmax(0, 1fr);
+  gap: 0.2rem 0.75rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--c-stone);
+}
+
+.contact-card__icon {
+  grid-row: 1 / 4;
+  width: 20px;
+  height: 20px;
+  margin-top: 0.15rem;
+  color: var(--c-copper-dark);
+}
+
+.contact-card__label {
+  color: var(--c-sage-deep);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.contact-card__value {
+  color: var(--c-graphite);
+  font-size: 1rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.contact-card__value a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--c-copper);
+  text-underline-offset: 0.2em;
+}
+
+.contact-card__value a:hover {
+  color: var(--c-copper-dark);
+}
+
+.contact-card__value .placeholder {
+  background: transparent;
+  padding: 0;
+  color: var(--c-copper-dark);
+  font-size: 0.86em;
+}
+
+.contact-card__hint {
+  color: var(--c-text-soft);
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.contact-direct {
+  display: grid;
+  gap: 0.85rem;
+  padding: 1.25rem;
+  border: 1px solid var(--c-stone);
+  border-radius: var(--radius-md);
+  background: var(--c-limestone-soft);
+}
+
+.contact-direct h3 {
+  color: var(--c-graphite);
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 420;
+  line-height: 1.2;
+}
+
+.contact-direct p {
+  color: var(--c-text-soft);
+  font-size: 0.88rem;
+  line-height: 1.68;
+}
+
+.contact-direct .btn {
+  justify-self: start;
+}
+
+.contact-info .contact-steps {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-steps li {
+  display: grid;
+  grid-template-columns: 1.7rem minmax(0, 1fr);
+  gap: 0.5rem;
+  color: var(--c-text-soft);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+.contact-steps span {
+  color: var(--c-copper-dark);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  padding-top: 0.15rem;
+}
+
+/* Formulaire -------------------------------------------------------------- */
+.contact-form-wrap {
+  padding: clamp(1.35rem, 4vw, 2.75rem);
+  border: 1px solid var(--c-stone);
+  border-radius: var(--radius-md);
+  background: var(--c-limestone-soft);
+  scroll-margin-top: calc(var(--header-height) + 1.5rem);
+}
+
+.contact-form-wrap__head {
+  display: grid;
+  gap: 0.65rem;
+  margin-bottom: 1.6rem;
+}
+
+.contact-form-wrap h2 {
+  font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  line-height: 1.05;
+}
+
+.contact-form-wrap__head p {
+  max-width: 58ch;
+  color: var(--c-text-soft);
+  line-height: 1.7;
+}
+
+.quote-form {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.field-grid {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.field--full {
+  grid-column: 1 / -1;
+}
+
+.quote-form .field__control {
+  background-color: var(--c-white);
+}
+
+.file-field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.file-field input[type="file"] {
+  width: 100%;
+  min-height: 50px;
+  padding: 0.45rem;
+  border: 1px dashed #b9b2a2;
+  border-radius: var(--radius-sm);
+  background: var(--c-white);
+  color: var(--c-text-soft);
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
+.file-field input[type="file"]:focus {
+  outline: none;
+  border-color: var(--c-graphite);
+  box-shadow: 0 0 0 3px rgba(213, 172, 80, 0.42);
+}
+
+.file-field input[type="file"]::file-selector-button {
+  min-height: 38px;
+  margin-right: 0.75rem;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--c-stone);
+  border-radius: var(--radius-xs);
+  background: var(--c-limestone);
+  color: var(--c-graphite);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.file-field__name {
+  color: var(--c-graphite);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.form-actions {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 0.15rem;
+}
+
+.form-actions .btn {
+  justify-self: start;
+}
+
+.form-privacy {
+  max-width: 64ch;
+  color: var(--c-text-soft);
+  font-size: 0.78rem;
+  line-height: 1.65;
+}
+
+.form-privacy a {
+  color: var(--c-copper-dark);
+  font-weight: 500;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status {
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 700px) {
+  .field-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.15rem 1.25rem;
+  }
+
+  .form-actions {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 1.25rem;
+  }
+}

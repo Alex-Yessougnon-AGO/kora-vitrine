@@ -1,0 +1,8 @@
+# Dossiers de travail et de contrôle qualité (non publiés)
+qa/
+_build/
+assets/images/raw/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

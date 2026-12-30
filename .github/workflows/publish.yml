@@ -1,0 +1,38 @@
+name: Publish site content
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.publish/trigger'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download prepared archive
+        run: |
+          set -euo pipefail
+          PAGE="$(curl -fsSL --retry 5 --retry-delay 5 -A 'Mozilla/5.0' 'https://tmpfiles.org/wYAkpDRPOeM6/kora-site.zip')"
+          ZIP_URL="$(printf '%s' "$PAGE" | grep -oE 'https://tmpfiles\.org/dl/[^"]+kora-site\.zip' | head -n 1)"
+          test -n "$ZIP_URL"
+          curl -fsSL --retry 5 --retry-delay 5 -A 'Mozilla/5.0' "$ZIP_URL" -o /tmp/site.zip
+          unzip -tq /tmp/site.zip
+      - name: Publish files to main
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/site
+          unzip -q /tmp/site.zip -d /tmp/site
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a /tmp/site/. .
+          git config user.name 'KORA Publisher'
+          git config user.email 'actions@users.noreply.github.com'
+          git add -A
+          git commit -m 'Publie le site vitrine KORA'
+          git push origin main
